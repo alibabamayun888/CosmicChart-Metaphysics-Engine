@@ -1,6 +1,11 @@
-# CosmicChart 周易易经八卦排盘｜四柱八字中国传统术数排盘引擎
+# CosmicChart｜周易易经传统文化排盘引擎｜四柱八字·奇门遁甲·七政四余
+
+**中国传统术数数字化研究与前端可视化项目** — 基于 HTML + JavaScript + Layui 构建的静态 Web 排盘界面，涵盖四柱八字、奇门遁甲、七政四余、紫微斗数、大六壬与神煞等传统文化主题的参数录入、关系图展示、趋势曲线与历史记录功能。
+
+**Chinese Metaphysics Chart Engine** — A static web project for traditional Chinese culture research, featuring Bazi, Qimen Dunjia, Qi Zheng Si Yu, relationship visualization, Five Elements trends and chart history. Built with HTML, JavaScript and Layui.
 
 [简体中文](README.md) | [繁體中文](README.zh-TW.md) | [English](README.en.md) | [项目主页](https://alibabamayun888.github.io/CosmicChart-Metaphysics-Engine/)
+
 
 <p align="center">
   <img src="https://img.shields.io/badge/Web-HTML%20%7C%20JavaScript-E7A93B" alt="HTML 与 JavaScript">
@@ -61,9 +66,10 @@ CosmicChart 旨在把传统命理排盘的输入、计算结果和可视化界�
 
 这些模块出现在项目现有定位与页面导航中。若要对外声明完整算法能力，建议补充对应源码入口、示例输入输出、测试用例和算法参考文献。
 
-### 数字资产周期研究
 
-线上 README 提到将传统星历方法用于数字资产周期观察。此类内容仅适合文化或学术研究，不能用于承诺价格走势、收益或交易时点。
+### 传统星历与周期研究
+
+项目曾探索将传统星历方法用于时间周期观察。相关内容仅适合文化或学术研究，不构成任何投资或交易建议。
 
 ## 当前技术结构
 
